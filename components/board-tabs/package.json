@@ -1,0 +1,37 @@
+{
+  "name": "@prepwise/board-tabs",
+  "version": "0.1.0",
+  "description": "Accessible React tabs for switching UK GCSE exam board content (AQA / Edexcel / OCR)",
+  "license": "MIT",
+  "author": {
+    "name": "PrepWise",
+    "url": "https://prepwise.uk"
+  },
+  "homepage": "https://github.com/prepwise/prepwise/tree/main/components/board-tabs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prepwise/prepwise.git",
+    "directory": "components/board-tabs"
+  },
+  "bugs": {
+    "url": "https://github.com/prepwise/prepwise/issues"
+  },
+  "keywords": [
+    "gcse",
+    "react",
+    "tabs",
+    "exam-board",
+    "aqa",
+    "edexcel",
+    "ocr",
+    "uk-education",
+    "edtech",
+    "accessibility"
+  ],
+  "main": "board-tabs.tsx",
+  "types": "board-tabs.tsx",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}
